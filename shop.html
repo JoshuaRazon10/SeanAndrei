@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrei Shop — Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🛒 Andrei Shop</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="shop-container">
+    <h2>Our Products</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="images/iphone.jpg" alt="Phone" />
+        <h3>Smartphone X</h3>
+        <p>₱19,999</p>
+        <button onclick="addToCart('Smartphone X', 19999, 'images/iphone.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/wireless.jpg" alt="Headphones" />
+        <h3>Wireless Headphones</h3>
+        <p>₱2,499</p>
+        <button onclick="addToCart('Wireless Headphones', 2499, 'images/wireless.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/shoes.jpg" alt="Shoes" />
+        <h3>Sport Shoes</h3>
+        <p>₱1,799</p>
+        <button onclick="addToCart('Sport Shoes', 1799, 'images/shoes.jpg')">Add to Cart</button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Andrei Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
